@@ -1,0 +1,148 @@
+/* ==============================
+   ページ全体
+   ============================== */
+body {
+    font-family: "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif; /* 日本語が読みやすいフォント */
+    font-size: 16px;
+    line-height: 1.6;          /* 行と行の間隔 */
+    color: #333;               /* 文字色（真っ黒より目にやさしい濃いグレー） */
+    background-color: #f5f6f8; /* 背景色（うすいグレー） */
+    max-width: 900px;          /* 横に広がりすぎないように最大幅を決める */
+    margin: 0 auto;            /* 左右の余白を自動にして中央寄せ */
+    padding: 20px;             /* ページの内側の余白 */
+}
+
+/* 見出し */
+h1 {
+    color: #2c3e50;
+    border-bottom: 3px solid #3498db; /* 見出しの下に青い線 */
+    padding-bottom: 8px;
+}
+
+/* リンク（「新規ユーザー登録」「一覧に戻る」など） */
+a {
+    color: #3498db;
+    text-decoration: none; /* 下線を消す */
+}
+
+a:hover {
+    text-decoration: underline; /* マウスを乗せたら下線を出す */
+}
+
+/* ==============================
+   一覧の表
+   ============================== */
+table {
+    width: 100%;               /* 横幅いっぱいに広げる */
+    border-collapse: collapse; /* セルの枠線を1本にまとめる */
+    margin-top: 20px;
+    background-color: #fff;    /* 表の背景は白 */
+}
+
+/* セル（見出しセル th と 通常セル td）共通 */
+th,
+td {
+    border: 1px solid #ddd; /* 枠線 */
+    padding: 10px 12px;     /* セルの内側の余白（行の間隔が広がる） */
+    text-align: left;
+}
+
+/* 見出しの行 */
+th {
+    background-color: #3498db; /* 見出しの背景色（青） */
+    color: #fff;               /* 見出しの文字色（白） */
+}
+
+/* 偶数行に色を付けて見やすくする（しま模様） */
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* マウスを乗せた行の色を変える */
+tbody tr:hover {
+    background-color: #eef6fc;
+}
+
+/* ==============================
+   入力フォーム
+   ============================== */
+form {
+    margin-top: 20px;
+}
+
+/* ラベル（「ユーザー名:」などの文字） */
+label {
+    display: block;     /* 1項目ずつ縦に並べる */
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* 文字・メール・数字の入力欄 */
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+    display: block;         /* ラベルの下に入力欄を置く */
+    width: 100%;
+    max-width: 400px;       /* 入力欄の最大の横幅 */
+    padding: 8px 10px;      /* 入力欄の内側の余白（高さが出る） */
+    margin-top: 5px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;     /* 角を少し丸くする */
+    box-sizing: border-box; /* padding を含めて幅を計算する */
+}
+
+/* 入力中の欄を目立たせる */
+input:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+/* 一覧表の中の編集・削除フォームは余白を付けない */
+td form {
+    margin-top: 0;
+}
+
+/* ==============================
+   ボタン
+   ============================== */
+/* ボタン共通の見た目 */
+button {
+    padding: 8px 16px;
+    font-size: 14px;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer; /* マウスを乗せると指の形にする */
+}
+
+/* マウスを乗せたら少し薄くする */
+button:hover {
+    opacity: 0.8;
+}
+
+/* 登録ボタン（緑） */
+.btn-create {
+    background-color: #27ae60;
+}
+
+/* 編集・更新ボタン（青） */
+.btn-edit {
+    background-color: #3498db;
+}
+
+/* 削除ボタン（赤） */
+.btn-delete {
+    background-color: #e74c3c;
+}
+
+/* ==============================
+   エラーメッセージ
+   ============================== */
+.error {
+    color: #e74c3c;            /* 赤い文字 */
+    background-color: #fdecea; /* うすい赤の背景 */
+    border: 1px solid #e74c3c;
+    border-radius: 4px;
+    padding: 10px 10px 10px 30px; /* 左は「・」の分だけ広くする */
+}
